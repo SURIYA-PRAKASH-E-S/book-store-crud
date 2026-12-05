@@ -21,7 +21,7 @@ A full-stack book catalog built with React, Express, and MongoDB. Add, browse, s
 
 ## 🌐 Live Demo
 
-[Open the Book Store Web](https://book-store-crud-frontend-peach.vercel.app/)
+[Open the Book Store Web](https://book-store-crud-coral.vercel.app/)
 
 ## 🚀 Deployment Tools
 
