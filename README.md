@@ -1,4 +1,4 @@
-# 📚 Book Store CRUD App
+# 📚 Book Store CRUD Website 
 
 A full-stack book catalog built with React, Express, and MongoDB. Add, browse, search, view, edit, and remove books.
 
@@ -13,27 +13,20 @@ A full-stack book catalog built with React, Express, and MongoDB. Add, browse, s
 - **RESTful API** – Backend APIs for CRUD operations.
 - **MongoDB Integration** – Store and manage book information.
 
-## 🛠️ Tech Stack
+## 🧰 Tech Stack
 
-### Frontend
-- React.js
-- JavaScript
-- HTML5
-- CSS3
-- Bootstrap
+- **Frontend:** React 19, React Router, Axios, Bootstrap 5, React-Bootstrap
+- **Backend:** Node.js, Express 5, Mongoose
+- **Database:** MongoDB
 
-### Backend
-- Node.js
-- Express.js
-- REST API
+## 🌐 Live Demo
 
-### Database
-- MongoDB
+[Open the Book Store Web](https://book-store-crud-frontend-peach.vercel.app/)
 
-### Development Tools
-- Visual Studio Code
-- Git & GitHub
-- Postman
+## 🚀 Deployment Tools
+
+- **Vercel** – Frontend
+- **Render** – Backend API
 
 ## 📌 Learning Objectives
 
